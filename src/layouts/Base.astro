@@ -12,7 +12,7 @@ const ogImage = `${Astro.url.origin}/og-image.png`;
 const ogUrl = Astro.url;
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-author="Yashraj">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -67,6 +67,11 @@ const ogUrl = Astro.url;
       "author": {
         "@type": "Organization",
         "name": "JWT Tool",
+      },
+      "creator": {
+        "@type": "Person",
+        "name": "Yashraj",
+        "url": "https://github.com/Yashraj5122",
       },
       "dateModified": new Date().toISOString().split("T")[0],
     })}>

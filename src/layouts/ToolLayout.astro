@@ -32,9 +32,9 @@ const { title, description } = Astro.props;
     </main>
 
     <footer
-      class="border-t border-white/10 py-8 text-sm text-gray-500"
+      class="border-t border-white/10 text-sm text-gray-500"
     >
-      <div class="mx-auto grid max-w-5xl gap-6 px-4 sm:grid-cols-2">
+      <div class="mx-auto grid max-w-5xl gap-6 px-4 py-8 sm:grid-cols-2">
         <div>
           <p class="font-semibold text-gray-300">JWT Tool</p>
           <p class="mt-1">
@@ -50,6 +50,14 @@ const { title, description } = Astro.props;
           <a href="/about" class="transition-colors hover:text-gray-300">About Us</a>
           <a href="/contact" class="transition-colors hover:text-gray-300">Contact Us</a>
         </div>
+      </div>
+      <div class="border-t border-white/[0.04] py-4 text-center">
+        <p class="flex items-center justify-center gap-1.5 text-xs text-gray-600">
+          <svg class="h-4 w-4 text-indigo-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4l8 8 8-8c0 8-16 10-16 14s16 4 16 0" />
+          </svg>
+          &copy; Yashraj Sinha
+        </p>
       </div>
     </footer>
   </div>
