@@ -1,0 +1,123 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+  keywords?: string;
+}
+
+const { title, description, keywords } = Astro.props;
+const ogImage = "/og-image.png";
+const ogUrl = Astro.url;
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="keywords" content={keywords ?? "JWT decoder, JWT encoder, JSON Web Token, verify JWT, decode JWT online, HMAC, RS256, ES256, JWT tool, online JWT debugger"} />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href={ogUrl} />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={ogUrl} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="JWT Decoder & Encoder — Decode, Verify & Sign JSON Web Tokens online, 100% client-side" />
+    <meta property="og:site_name" content="JWT Tool" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JWT Decoder & Encoder",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Security Utility",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "description": description,
+      "url": ogUrl.toString(),
+      "image": `${ogUrl.origin}${ogImage}`,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "JWT Tool",
+      },
+      "dateModified": new Date().toISOString().split("T")[0],
+    })}>
+    </script>
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a JWT token?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A JWT (JSON Web Token) is an open standard (RFC 7519) for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with HMAC algorithm) or a public/private key pair (with RSA or ECDSA)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to decode a JWT token?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To decode a JWT, paste the complete token (header.payload.signature) into the Decode tab. The tool automatically splits the token into its three parts, formats the JSON, and displays any security warnings. No manual Base64URL decoding needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to verify a JWT signature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Switch to the Verify tab, paste your JWT token, and enter the corresponding secret (for HMAC) or public key (for RSA/ECDSA). The tool cryptographically verifies the signature using the Web Crypto API in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What JWT algorithms are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This tool supports HMAC (HS256, HS384, HS512), RSA (RS256, RS384, RS512), and ECDSA (ES256, ES384, ES512). For encoding, you can choose any of these. For verification, the algorithm is detected automatically from the JWT header."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to create a signed JWT token?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the Encode tab. Edit the header and payload JSON, select your signing algorithm, enter your secret or private key, and click Sign JWT. The tool generates a complete signed token ready for use in API requests, auth flows, or testing."
+          }
+        }
+      ]
+    })}>
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

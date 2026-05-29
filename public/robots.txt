@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jwt-tool.pages.dev/sitemap-index.xml
