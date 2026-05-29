@@ -10,7 +10,7 @@ export default function TokenInput({
   placeholder = "Paste your JWT token here...",
 }: TokenInputProps) {
   return (
-    <div className="rounded-lg border border-gray-700/50 bg-gray-900/50 transition-colors focus-within:border-indigo-500">
+    <div className="rounded-lg border border-white/10 bg-white/[0.04] transition-colors focus-within:border-indigo-500">
       <textarea
         value={value}
         onChange={(e) => onChange(e.target.value)}

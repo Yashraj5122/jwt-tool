@@ -24,7 +24,7 @@ export default function DecodeTab() {
       <TokenInput value={token} onChange={setToken} />
 
       {result && "error" in result ? (
-        <div className="rounded-lg border border-red-800/50 bg-red-950/30 px-4 py-3 text-sm text-red-300">
+        <div className="rounded-lg border border-red-500/20 bg-red-950/20 px-4 py-3 text-sm text-red-300">
           {result.error}
         </div>
       ) : result ? (
@@ -38,7 +38,7 @@ export default function DecodeTab() {
           />
         </>
       ) : (
-        <div className="rounded-lg border border-dashed border-gray-700/50 px-4 py-8 text-center text-sm text-gray-500">
+        <div className="rounded-lg border border-dashed border-white/10 px-4 py-8 text-center text-sm text-gray-500">
           Paste a JWT token above to decode it
         </div>
       )}

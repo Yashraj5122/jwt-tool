@@ -104,7 +104,7 @@ export default function EncodeTab() {
           <select
             value={algorithm}
             onChange={(e) => setAlgorithm(e.target.value)}
-            className="w-full rounded-lg border border-gray-700/50 bg-gray-900/50 px-3 py-2.5 font-mono text-sm text-gray-100 outline-none focus:border-indigo-500"
+            className="w-full rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2.5 font-mono text-sm text-gray-100 outline-none focus:border-indigo-500"
           >
             {ALGORITHMS.map((a) => (
               <option key={a.value} value={a.value}>
@@ -121,7 +121,7 @@ export default function EncodeTab() {
           <input
             value={secret}
             onChange={(e) => setSecret(e.target.value)}
-            className="w-full rounded-lg border border-gray-700/50 bg-gray-900/50 px-3 py-2.5 font-mono text-sm text-gray-100 outline-none placeholder:text-gray-600 focus:border-indigo-500"
+            className="w-full rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2.5 font-mono text-sm text-gray-100 outline-none placeholder:text-gray-600 focus:border-indigo-500"
             placeholder={
               isSymmetric(algorithm)
                 ? "Enter HMAC secret..."
@@ -140,7 +140,7 @@ export default function EncodeTab() {
       </button>
 
       {error && (
-        <div className="rounded-lg border border-red-800/50 bg-red-950/30 px-4 py-3 text-sm text-red-300">
+        <div className="rounded-lg border border-red-500/20 bg-red-950/20 px-4 py-3 text-sm text-red-300">
           {error}
         </div>
       )}
@@ -153,7 +153,7 @@ export default function EncodeTab() {
             </span>
             <CopyButton text={output} label="Copy Token" />
           </div>
-          <div className="overflow-x-auto rounded-lg border border-emerald-800/50 bg-gray-900/50 p-4">
+          <div className="overflow-x-auto rounded-lg border border-emerald-500/20 bg-white/[0.04] p-4">
             <code className="break-all font-mono text-sm text-emerald-200">{output}</code>
           </div>
         </div>

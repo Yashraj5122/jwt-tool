@@ -13,7 +13,7 @@ const TABS: { id: TabId; label: string; icon: string }[] = [
 
 export default function TabBar({ activeTab, onTabChange }: TabBarProps) {
   return (
-    <div className="flex border-b border-gray-800">
+    <div className="flex border-b border-white/10">
       {TABS.map((tab) => (
         <button
           key={tab.id}

@@ -11,17 +11,14 @@ const { title, description } = Astro.props;
 
 <Base title={title} description={description}>
   <div class="flex min-h-screen flex-col">
-    <header class="border-b border-gray-800">
+    <header class="border-b border-white/10">
       <div
         class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4"
       >
-        <a href="/" class="flex items-center gap-2 text-lg font-semibold">
-          <span class="text-indigo-400">&#123;&#125;</span>
+        <a href="/" class="flex items-center gap-2 text-lg font-semibold tracking-tight">
+          <span class="flex h-7 w-7 items-center justify-center rounded-md bg-indigo-500/10 text-sm text-indigo-400">&#123;&#125;</span>
           <span>JWT Tool</span>
         </a>
-        <nav class="flex items-center gap-4 text-sm text-gray-400">
-          <a href="/" class="hover:text-white transition-colors">Home</a>
-        </nav>
       </div>
     </header>
 
@@ -30,7 +27,7 @@ const { title, description } = Astro.props;
     </main>
 
     <footer
-      class="border-t border-gray-800 py-6 text-center text-sm text-gray-500"
+      class="border-t border-white/10 py-6 text-center text-sm text-gray-500"
     >
       <p>100% client-side. Your tokens never leave your browser.</p>
       <p class="mt-2">

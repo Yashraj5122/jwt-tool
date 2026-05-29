@@ -21,7 +21,7 @@ const DOT_COLOR: Record<string, string> = {
 };
 
 function Panel({ title, color, content, copyText }: PanelProps) {
-  const bg = PANEL_BG[color] || "bg-gray-800 border-gray-700";
+  const bg = PANEL_BG[color] || "bg-white/10 border-white/20";
   const dot = DOT_COLOR[color] || "bg-gray-400";
 
   return (
@@ -100,7 +100,7 @@ export default function TokenDisplay({ header, payload, signature, rawToken }: T
         copyText={JSON.stringify(payload)}
       />
       {dateBadges.length > 0 && (
-        <div className="flex flex-wrap gap-3 rounded-lg border border-gray-800 bg-gray-900/50 px-4 py-2">
+        <div className="flex flex-wrap gap-3 rounded-lg border border-white/10 bg-white/[0.04] px-4 py-2">
           {dateBadges.map(({ key, val }) => (
             <DateBadge key={key} label={key} unixSeconds={val} />
           ))}

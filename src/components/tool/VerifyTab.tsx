@@ -43,7 +43,7 @@ export default function VerifyTab() {
         <textarea
           value={secret}
           onChange={(e) => setSecret(e.target.value)}
-          className="w-full rounded-lg border border-gray-700/50 bg-gray-900/50 px-3 py-2.5 font-mono text-sm text-gray-100 outline-none placeholder:text-gray-600 focus:border-indigo-500"
+          className="w-full rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2.5 font-mono text-sm text-gray-100 outline-none placeholder:text-gray-600 focus:border-indigo-500"
           rows={3}
           placeholder="Enter HMAC secret or PEM public key..."
         />
@@ -61,8 +61,8 @@ export default function VerifyTab() {
         <div
           className={`rounded-lg border p-4 ${
             result.valid
-              ? "border-emerald-800/50 bg-emerald-950/30"
-              : "border-red-800/50 bg-red-950/30"
+              ? "border-emerald-500/20 bg-emerald-950/20"
+              : "border-red-500/20 bg-red-950/20"
           }`}
         >
           <div className="mb-2 flex items-center gap-2">
@@ -78,7 +78,7 @@ export default function VerifyTab() {
             <p className="text-sm text-red-300">{result.error}</p>
           )}
           {result.payload && (
-            <pre className="mt-3 overflow-x-auto rounded-lg bg-gray-900/50 p-3 font-mono text-sm text-gray-300">
+            <pre className="mt-3 overflow-x-auto rounded-lg bg-white/[0.04] p-3 font-mono text-sm text-gray-300">
               {JSON.stringify(result.payload, null, 2)}
             </pre>
           )}

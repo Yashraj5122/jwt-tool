@@ -5,9 +5,9 @@ interface SecurityBadgeProps {
 }
 
 const TYPE_STYLES: Record<string, string> = {
-  critical: "border-red-800/50 bg-red-950/50 text-red-300",
-  warning: "border-amber-800/50 bg-amber-950/50 text-amber-300",
-  info: "border-blue-800/50 bg-blue-950/50 text-blue-300",
+  critical: "border-red-500/20 bg-red-950/30 text-red-300",
+  warning: "border-amber-500/20 bg-amber-950/30 text-amber-300",
+  info: "border-blue-500/20 bg-blue-950/30 text-blue-300",
 };
 
 const TYPE_ICONS: Record<string, string> = {
@@ -19,7 +19,7 @@ const TYPE_ICONS: Record<string, string> = {
 export default function SecurityBadge({ warnings }: SecurityBadgeProps) {
   if (warnings.length === 0) {
     return (
-      <div className="rounded-lg border border-emerald-800/50 bg-emerald-950/30 px-4 py-3 text-sm text-emerald-300">
+      <div className="rounded-lg border border-emerald-500/20 bg-emerald-950/20 px-4 py-3 text-sm text-emerald-300">
         No security issues detected.
       </div>
     );

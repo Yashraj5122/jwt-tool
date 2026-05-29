@@ -9,8 +9,8 @@ interface JsonEditorProps {
 }
 
 const BORDER_COLORS = {
-  rose: "border-rose-700/50 focus-within:border-rose-500",
-  indigo: "border-indigo-700/50 focus-within:border-indigo-500",
+  rose: "border-rose-500/20 focus-within:border-rose-500",
+  indigo: "border-indigo-500/20 focus-within:border-indigo-500",
 };
 
 const LABEL_COLORS = {
@@ -47,7 +47,7 @@ export default function JsonEditor({ value, onChange, label, color, minHeight = 
         {error && <span className="text-xs text-red-400">{error}</span>}
       </div>
       <div
-        className={`rounded-lg border bg-gray-900/50 p-0 transition-colors ${BORDER_COLORS[color]}`}
+        className={`rounded-lg border bg-white/[0.04] p-0 transition-colors ${BORDER_COLORS[color]}`}
       >
         <textarea
           value={local}
