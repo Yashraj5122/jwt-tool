@@ -1,0 +1,62 @@
+---
+import ToolLayout from "../layouts/ToolLayout.astro";
+---
+
+<ToolLayout
+  title="About — JWT Decoder & Encoder | JWT Tool"
+  description="About JWT Tool — a free, open-source, client-side JWT decoder, encoder, and verifier built with Astro, React, and jose."
+>
+  <div class="mx-auto max-w-3xl px-4 py-12 sm:py-16">
+    <h1 class="mb-8 text-3xl font-bold tracking-tight sm:text-4xl">
+      About JWT Tool
+    </h1>
+
+    <div class="space-y-6 text-sm leading-relaxed text-gray-300">
+      <section>
+        <h2 class="mb-3 text-lg font-semibold text-white">What It Is</h2>
+        <p>
+          JWT Tool is a free, privacy-first utility for decoding, encoding, and
+          verifying JSON Web Tokens (JWTs). Everything runs in your browser —
+          no data is ever sent to a server, and you can even use the tool
+          offline after the initial page load.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-lg font-semibold text-white">
+          Why We Built It
+        </h2>
+        <p>
+          Existing JWT tools often send your tokens to a server for processing,
+          which is a security concern when working with real tokens and secrets.
+          We wanted a tool that respects your privacy while providing full JWT
+          support — decode, encode, verify, and security analysis — all on your
+          own machine.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-lg font-semibold text-white">Tech Stack</h2>
+        <ul class="list-disc space-y-1 pl-5">
+          <li><strong class="text-indigo-300">Astro</strong> v5 — static site generation</li>
+          <li><strong class="text-indigo-300">React</strong> 19 — interactive tool component</li>
+          <li><strong class="text-indigo-300">jose</strong> v6 — JWT signing and verification</li>
+          <li><strong class="text-indigo-300">Tailwind CSS</strong> v4 — styling</li>
+          <li><strong class="text-indigo-300">Playwright</strong> — end-to-end testing</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-lg font-semibold text-white">Open Source</h2>
+        <p>
+          JWT Tool is open source and available on{" "}
+          <a
+            href="https://github.com/Yashraj5122/jwt-tool"
+            class="text-indigo-400 hover:text-indigo-300"
+            >GitHub</a
+          >. Contributions, bug reports, and feature requests are welcome.
+        </p>
+      </section>
+    </div>
+  </div>
+</ToolLayout>
