@@ -136,6 +136,62 @@ const ogUrl = Astro.url;
             "@type": "Answer",
             "text": "The exp claim defines when a token expires as a Unix timestamp. Once expired, a JWT should be rejected by the verifier. This tool automatically detects expired tokens and warns about tokens missing the exp claim."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between HS256 and RS256?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HS256 (HMAC-SHA256) uses a single shared secret for both signing and verification, making it faster but requiring the secret to be kept private on both ends. RS256 (RSA-SHA256) uses a private/public key pair. RS256 is preferred for multi-service architectures where the verifier should not be able to create new tokens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should a JWT secret be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For HS256, the secret should be at least 32 bytes (256 bits). For HS384, at least 48 bytes. For HS512, at least 64 bytes. Using a shorter secret weakens the security of the signature and makes it vulnerable to brute-force attacks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use JWT without a signature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technically yes, setting the alg header to none creates an unsecured JWT with no signature. However, this is a critical security risk. Production systems must reject alg: none tokens. This tool flags them as a security warning and will refuse to verify them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the standard JWT payload structure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A JWT payload contains registered claims (standardized), public claims, and private claims. Standard registered claims include iss (issuer), sub (subject), aud (audience), exp (expiration), nbf (not before), iat (issued at), and jti (JWT ID)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I securely store JWTs in the browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For maximum security, store JWTs in an httpOnly secure cookie with SameSite=Strict to prevent XSS attacks. Avoid localStorage if possible. If you must use client-side storage, consider session storage and ensure proper CSP headers are configured."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between JWT and session auth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Session-based auth stores session data on the server and sends a session ID cookie to the client. JWT auth encodes all user data inside the token itself, so no server-side session storage is needed. JWTs are stateless and scale better horizontally, but sessions offer easier revocation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to handle JWT token refresh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A common pattern uses a short-lived access token (15-60 minutes) paired with a longer-lived refresh token (days or weeks). When the access token expires, the client sends the refresh token to a dedicated endpoint to get a new access token without requiring the user to log in again."
+          }
         }
       ]
     })}>
