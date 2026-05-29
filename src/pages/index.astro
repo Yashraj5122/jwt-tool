@@ -194,80 +194,74 @@ const description =
           </h2>
         </div>
         <div class="divide-y divide-white/[0.06]">
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               What is a JWT token?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               A JWT (JSON Web Token) is an open standard (RFC 7519) for securely
               transmitting information between parties as a JSON object. This
               information can be verified and trusted because it is digitally
               signed. JWTs can be signed using a secret (with HMAC algorithm) or
               a public/private key pair (with RSA or ECDSA).
             </p>
-          </div>
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               How to decode a JWT token?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               To decode a JWT, paste the complete token
               (header.payload.signature) into the Decode tab. The tool
               automatically splits the token into its three parts, formats the
               JSON, and displays any security warnings. No manual Base64URL
               decoding needed.
             </p>
-          </div>
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               How to verify a JWT signature?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               Switch to the Verify tab, paste your JWT token, and enter the
               corresponding secret (for HMAC) or public key (for RSA/ECDSA). The
               tool cryptographically verifies the signature using the Web Crypto
               API in your browser.
             </p>
-          </div>
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               What JWT algorithms are supported?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               This tool supports HMAC (HS256, HS384, HS512), RSA (RS256, RS384,
               RS512), and ECDSA (ES256, ES384, ES512). For encoding, you can
               choose any of these. For verification, the algorithm is detected
               automatically from the JWT header.
             </p>
-          </div>
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               How to create a signed JWT token?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               Use the Encode tab. Edit the header and payload JSON, select your
               signing algorithm, enter your secret or private key, and click
               Sign JWT. The tool generates a complete signed token ready for use
               in API requests, auth flows, or testing.
             </p>
-          </div>
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               Are JWTs encrypted?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               No. JWTs are <strong class="text-indigo-300"
                 >encoded, not encrypted</strong
               >. The header and payload are Base64URL-encoded, which anyone can
@@ -275,14 +269,13 @@ const description =
               secrets, or personal data in a JWT payload. For confidential data,
               use JWE (JSON Web Encryption) instead.
             </p>
-          </div>
-          <div
-            class="border-l-2 border-indigo-500 py-5 pl-5 first:pt-0 last:pb-0"
-          >
-            <h3 class="text-base font-semibold text-white">
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
               What is the JWT expiration (exp) claim?
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-gray-400">
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
               The <code class="text-indigo-300">exp</code> (expiration) claim defines
               when a token expires as a Unix timestamp. Once expired, a JWT is no
               longer valid and should be rejected by the verifier. This tool automatically
@@ -291,7 +284,70 @@ const description =
               >
               claim — a common security gap in production systems.
             </p>
-          </div>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              What is the difference between HS256 and RS256?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              HS256 (HMAC-SHA256) uses a single shared secret for both signing and verification, making it faster but requiring the secret to be kept private on both ends. RS256 (RSA-SHA256) uses a private/public key pair — you sign with the private key and verify with the public key, which can be safely shared. RS256 is preferred for multi-service architectures where the verifier should not be able to create new tokens.
+            </p>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              How long should a JWT secret be?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              For HS256, the secret should be at least 32 bytes (256 bits). For HS384, at least 48 bytes. For HS512, at least 64 bytes. Using a shorter secret weakens the security of the signature and makes it vulnerable to brute-force attacks. This tool will warn you if your secret is too short.
+            </p>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              Can I use JWT without a signature?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              Technically yes — setting the <code class="text-indigo-300">alg</code> header to <code class="text-indigo-300">none</code> creates an unsecured JWT with no signature. However, this is a critical security risk. Production systems must reject <code class="text-indigo-300">alg: none</code> tokens. This tool flags them as a security warning and will refuse to verify them.
+            </p>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              What is the standard JWT payload structure?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              A JWT payload contains registered claims (standardized), public claims (custom but collision-resistant), and private claims (custom agreements between parties). Standard registered claims include <code class="text-indigo-300">iss</code> (issuer), <code class="text-indigo-300">sub</code> (subject), <code class="text-indigo-300">aud</code> (audience), <code class="text-indigo-300">exp</code> (expiration), <code class="text-indigo-300">nbf</code> (not before), <code class="text-indigo-300">iat</code> (issued at), and <code class="text-indigo-300">jti</code> (JWT ID).
+            </p>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              How do I securely store JWTs in the browser?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              For maximum security, store JWTs in an <code class="text-indigo-300">httpOnly</code> secure cookie with <code class="text-indigo-300">SameSite=Strict</code> to prevent XSS attacks. Avoid <code class="text-indigo-300">localStorage</code> if possible, since any XSS vulnerability can expose stored tokens. If you must use client-side storage, consider using session storage and ensure proper CSP headers are configured.
+            </p>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              What is the difference between JWT and session auth?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              Session-based auth stores session data on the server and sends a session ID cookie to the client. JWT auth encodes all user data inside the token itself, so no server-side session storage is needed. JWTs are stateless and scale better horizontally, but sessions offer easier revocation since the server controls active sessions. Each approach has trade-offs depending on your use case.
+            </p>
+          </details>
+          <details class="group py-4 first:pt-0 last:pb-0">
+            <summary class="flex cursor-pointer items-center justify-between text-base font-semibold text-white">
+              How to handle JWT token refresh?
+              <svg class="h-4 w-4 shrink-0 text-gray-500 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              A common pattern uses a short-lived access token (15-60 minutes) paired with a longer-lived refresh token (days or weeks). When the access token expires, the client sends the refresh token to a dedicated endpoint to get a new access token without requiring the user to log in again. The refresh token should be stored securely and rotated on each use to limit damage if compromised.
+            </p>
+          </details>
         </div>
       </div>
     </section>
