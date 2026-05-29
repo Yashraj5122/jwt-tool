@@ -66,12 +66,21 @@ export default function VerifyTab() {
           }`}
         >
           <div className="mb-2 flex items-center gap-2">
+            {result.valid ? (
+              <svg aria-hidden="true" className="h-5 w-5 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+            ) : (
+              <svg aria-hidden="true" className="h-5 w-5 text-red-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <path d="M18 6L6 18M6 6l12 12" />
+              </svg>
+            )}
             <span
               className={`text-lg font-bold ${
                 result.valid ? "text-emerald-400" : "text-red-400"
               }`}
             >
-              {result.valid ? "✓ Signature Valid" : "✕ Signature Invalid"}
+              {result.valid ? "Signature Valid" : "Signature Invalid"}
             </span>
           </div>
           {result.error && (
